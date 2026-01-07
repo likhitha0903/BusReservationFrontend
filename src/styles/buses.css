@@ -1,0 +1,81 @@
+.buses-page {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.page-title {
+  font-weight: 800;
+}
+
+.bus-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: grid;
+  grid-template-columns: 2fr 3fr 2fr;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,.08);
+}
+
+.bus-left h5 {
+  margin-bottom: .3rem;
+  font-weight: 700;
+}
+
+.bus-type {
+  color: #666;
+  font-size: .9rem;
+}
+
+.bus-middle {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.bus-middle p {
+  margin: 0;
+  font-size: .85rem;
+  color: #777;
+}
+
+.duration span {
+  font-size: .9rem;
+  color: #4361ee;
+  font-weight: 600;
+}
+
+.bus-right {
+  text-align: right;
+}
+
+.rating {
+  font-weight: 600;
+}
+
+.price {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: .3rem 0;
+}
+
+.seats {
+  font-size: .85rem;
+  color: green;
+  margin-bottom: .5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .bus-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .bus-right {
+    text-align: center;
+  }
+}
